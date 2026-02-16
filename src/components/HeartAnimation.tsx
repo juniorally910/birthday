@@ -52,8 +52,7 @@ export function HeartAnimation({ onComplete }: HeartAnimationProps) {
 
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-      // Calculate current position on heart path
-      const t = progress * Math.PI * 2;
+     
 
       // Draw all layers
       for (let layerIndex = 0; layerIndex < numLayers; layerIndex++) {

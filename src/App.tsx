@@ -99,14 +99,11 @@ export default function App() {
     }
   };
 
-  const handleRestart = () => {
-    setStage('heart');
-    setCurrentMessageIndex(0);
-  };
+ 
 
   return (
     <div 
-      className="size-full min-h-screen bg-gradient-to-br from-pink-950 via-pink-900 to-rose-950 flex flex-col items-center justify-center relative overflow-hidden cursor-pointer"
+      className="size-full min-h-screen bg-linear-to-br from-pink-950 via-pink-900 to-rose-950 flex flex-col items-center justify-center relative overflow-hidden cursor-pointer"
       onClick={handleTap}
     >
       {/* Floating particles effect */}
